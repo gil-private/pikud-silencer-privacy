@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pikud Silencer — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  h1 { border-bottom: 2px solid #eee; padding-bottom: 0.3rem; }
+  h2 { margin-top: 2rem; }
+  code { background: #f4f4f4; padding: 0.1rem 0.3rem; border-radius: 3px; }
+  .meta { color: #666; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — Pikud Silencer</h1>
+<p class="meta">Effective date: 2026-04-08 &middot; Last updated: 2026-04-08</p>
+
+<h2>Summary</h2>
+<p><strong>Pikud Silencer does not collect, store, transmit, or share any personal data.</strong> The app runs entirely on your device, has no backend server, no analytics, no advertising, and no third-party SDKs that collect data.</p>
+
+<h2>Data we collect</h2>
+<p><strong>None.</strong> The app does not collect personally identifiable information, device identifiers, location data, contacts, usage statistics, crash reports, or any other data.</p>
+
+<h2>Data we share</h2>
+<p><strong>None.</strong> Because nothing is collected, nothing is shared with any third party, and no data ever leaves your device.</p>
+
+<h2>Permissions used and why</h2>
+<p>The app requests the following Android permissions, all of which are used <strong>locally on your device only</strong>:</p>
+<ul>
+  <li><code>ACCESS_NOTIFICATION_POLICY</code> — to enable Do Not Disturb (Total Silence) for the duration you choose, and disable it when the timer ends.</li>
+  <li><code>MODIFY_AUDIO_SETTINGS</code> — to set the alarm and ring stream volumes to zero while the silencer is active, and to restore them when the timer ends.</li>
+  <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_SPECIAL_USE</code> — to keep a small foreground service running while the silencer is active, so the system does not stop the silencing logic. The service displays a persistent notification while active and stops automatically when the timer ends or you tap Stop.</li>
+</ul>
+<p>None of these permissions are used to read or transmit any data off your device.</p>
+
+<h2>Local storage</h2>
+<p>The app stores a single small preferences file (Android SharedPreferences) on your device, used only to remember whether the silencer is currently active and when its timer ends. This file never leaves the device and is removed when you uninstall the app.</p>
+
+<h2>Children's privacy</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect any information from them. Since the app collects no information from anyone, this is true by design.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this privacy policy is updated, the new version will be published at this same URL with an updated "Last updated" date above.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions related to this app, contact: <strong>gil.mualem@gmail.com</strong></p>
+
+<hr>
+<p class="meta">This app is published as a personal project. Source repository: <a href="https://github.com/gil-private/sandbox">github.com/gil-private/sandbox</a></p>
+
+</body>
+</html>
